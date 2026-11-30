@@ -78,6 +78,8 @@ Regla del libro: **Lucía = `gemini-3.8-flash-tts`** y **Mateo = `gemini-3.8-fla
 - Actividad 10: el feedback ya no usa un recuadro con borde y fondo; queda como texto rojo/verde, igual que el resto de las actividades.
 - Actividad 12: la consigna de /f/ de Mateo ahora termina con el fonema /f/ audible; Lucía ya lo tenía. Auditoría de las 27 consignas con “sonido /x/” al final: sin otros faltantes.
 - Actividades de escritura: al tocar las tarjetas (Paleta, Pino, Puma…) el audio ya no se reproduce a 0,7/0,6; vuelve a velocidad normal y desaparece el entrecortado, en Lucía y Mateo. Las consignas quedaron como estaban.
+- Actividad 6, parte 2: `pg056_sec001_ans_item-6` (Yerba) regenerada en Lucía y Mateo; ahora dice solo “Yerba”, sin “mate”.
+- Actividad 20, parte 2: `pg069_n0038` (Tenedor) corregida en Lucía con el clip de `gl284`; Mateo ya decía “tenedor”.
 
 ## Pendiente
 
