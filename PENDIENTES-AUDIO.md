@@ -1,7 +1,7 @@
 # Audios pendientes de regenerar (TTS)
 
 Fecha de registro: 2026-11-24
-Actualizado: 2026-11-27 (lectura fácil: 53 clips de Mateo y 94 de Lucía; “coyote” y “ovejas” resueltos en Mateo)
+Actualizado: 2026-11-30 (lectura fácil completa 252/252 y consigna larga de la actividad 11 corregida)
 
 Regla del libro: **Lucía = `gemini-3.8-flash-tts`** y **Mateo = `gemini-3.8-flash-lite-tts`**. No mezclar modelos por voz.
 
@@ -41,9 +41,27 @@ Regla del libro: **Lucía = `gemini-3.8-flash-tts`** y **Mateo = `gemini-3.8-fla
 | Tanda | Detalle | Estado |
 |---|---|---|
 | Lectura fácil — Mateo | 53 clips pendientes | **Completo**: 252 de 252 con archivo propio. |
-| Lectura fácil — Lucía | 97 clips pendientes | **94 generados**; quedan 3 por el límite diario de 100 solicitudes. |
+| Lectura fácil — Lucía | 97 clips pendientes | **94 generados** el 27/11; los 3 restantes se completaron el 30/11. |
 | Coyote — Mateo | `pg037_sec001_ans_item-8`, `pg037_n0016`, `gl072`, `pg037_s2_easy_read`, `pg040_s2_easy_read` | Regenerados con la grafía “coshote”; verificado 2/2 que suena con sh. |
 | Ovejas — Mateo | `pg067_n0024`, `pg067_s2_easy_read` y `gl218_def` | Regenerados; “ovejas” verificado 2/2 (antes decía “ovecas/bejas”). La lectura fácil quedó incluida en la tanda. |
+
+## Completados el 2026-11-30
+
+| ID | Voz | Estado |
+|---|---|---|
+| `text-pg026-26_easy_read` | Lucía | Generado y verificado (7,5 s). |
+| `text-pg027-31_easy_read` | Lucía | Generado y verificado (4,4 s). |
+| `text-pg027-32_easy_read` | Lucía | Generado y verificado (6,0 s). |
+
+**Lectura fácil completa:** 252 de 252 clips con archivo propio en Lucía y en Mateo.
+
+## Pronunciación corregida el 2026-11-30
+
+| ID | Palabra | Voz | Estado |
+|---|---|---|---|
+| `gl125` | Gota | Lucía | Regenerada; verificada como “gota”, no “gosta” (actividad 17 y glosario). |
+| `gl016` | Beso | Lucía | Regenerada con entonación natural y descendente; sirve para las actividades 16 y 17. |
+| `pg013_word_nena` / `gl193` | Nena | Lucía | Regenerada con acento en la “e” y la “a” final descendente; actividad 18 y glosario. |
 
 ## Otros arreglos
 
@@ -59,27 +77,20 @@ Regla del libro: **Lucía = `gemini-3.8-flash-tts`** y **Mateo = `gemini-3.8-fla
 - Actividad 9: la consigna de /m/ ahora termina con el fonema /m/ audible en Lucía y Mateo.
 - Actividad 10: el feedback ya no usa un recuadro con borde y fondo; queda como texto rojo/verde, igual que el resto de las actividades.
 - Actividad 12: la consigna de /f/ de Mateo ahora termina con el fonema /f/ audible; Lucía ya lo tenía. Auditoría de las 27 consignas con “sonido /x/” al final: sin otros faltantes.
+- Actividades de escritura: al tocar las tarjetas (Paleta, Pino, Puma…) el audio ya no se reproduce a 0,7/0,6; vuelve a velocidad normal y desaparece el entrecortado, en Lucía y Mateo. Las consignas quedaron como estaban.
 
 ## Pendiente
 
-### Lectura fácil — Lucía (3)
+### Lectura fácil
 
-El 2026-11-27 Lucía alcanzó el límite diario de 100 solicitudes. Faltan estos 3 clips:
+Sin pendientes: **252 de 252** clips con archivo propio en Lucía y en Mateo.
 
-- `text-pg026-26_easy_read`
-- `text-pg027-31_easy_read`
-- `text-pg027-32_easy_read`
-
-Mateo ya tiene los 252 clips de lectura fácil; Lucía tiene 249 de 252.
-
-Nota: el libro usa **252** clips de lectura fácil.
-
-- El detalle de esta tanda está en `pendientes_easy_read.json`.
+- `pendientes_easy_read.json` quedó vacío para ambas voces.
 - La lectura normal, las tarjetas y las consignas usan siempre Lucía o Mateo.
 
 ### Otras consignas
 
-- `text-pg017-22` — Consigna de la letra C: revisar el mismo caso del sonido /c/.
+- `text-pg017-22` — **Resuelto**: consigna larga de la actividad 11 (C, E, F, S, T, V). Se empalmaron los fonemas /k/, /f/, /s/, /t/ y /b/ con los clips `fono_*` (pausa de 0,12 s antes y 0,28 s después); la /e/ ya se escuchaba. Verificado en Lucía y Mateo.
 - `pg073_n0032` — **Resuelto**: la consigna de la actividad 25 ya dice el fonema /k/, no “ka”.
 
 ## Verificación

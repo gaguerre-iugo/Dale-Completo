@@ -2889,9 +2889,12 @@ border-color: transparent !important;
   box-shadow: none !important;
 }
 
+/* Sin anillo de hover en los interruptores: al activarlos el puntero queda
+   encima y el anillo se percibía como un borde que no correspondía. El foco
+   de teclado (:focus-visible) se conserva. */
 body.reflow-book .reflow-reader-panel
   [role="switch"]:hover:not(:disabled):not([aria-disabled="true"])::after {
-box-shadow: 0 0 0 3px rgb(102 198 192 / 55%);
+box-shadow: 0 0 0 0 transparent;
 }
 
 body.reflow-book .reflow-reader-panel [role="switch"]:active:not(:disabled):not([aria-disabled="true"]) {
