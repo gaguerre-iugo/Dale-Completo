@@ -102,3 +102,13 @@ Sin pendientes: **252 de 252** clips con archivo propio en Lucía y en Mateo.
 3. Actualizar catálogo: `python tools/voice/update_voice_catalog.py`
 4. Refrescar preloader: `python tools/voice/bump_asset_version.py offline-preloader.js` y `python tools/voice/refresh_preloader.py`
 5. Auditoría: `python C:\Users\germa\AppData\Local\Temp\opencode\audit_all.py`
+
+## Auditoría sistemática del 2026-11-30
+
+Detalle completo en AUDITORIA-AUDIOS.md. Resumen:
+
+- 4.007 archivos revisados: transcripción contra el texto esperado, duración, silencios, voz y catálogo.
+- Corregidas 4 consignas de Lucía con texto viejo: pg066_n0010, pg066_n0012, pg073_n0009 y pg073_n0011.
+- Corregida pg038_im011 de Mateo, que omitía las 20 letras de la imagen.
+- Mateo: 95 de 150 clips que caían al archivo compartido ya tienen voz propia. Quedan 55 por el límite de 100 pedidos diarios de gemini-3.8-flash-lite-tts.
+- De 9 candidatos, 7 eran falsos positivos (confirmados de oído). Corregidos mago y llama, los dos de Mateo.
