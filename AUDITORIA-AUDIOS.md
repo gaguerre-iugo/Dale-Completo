@@ -26,15 +26,13 @@ Revisión sistemática de los 4.007 archivos de audio del libro (3.170 IDs por v
 
 Las cuatro consignas de Lucía decían una frase que ya no está en pantalla. Mateo ya tenía la versión correcta.
 
-## Mateo: 95 de 150 clips recuperados
+## Mateo: 150 de 150 clips recuperados
 
 231 IDs no tenían grabación propia y caían al archivo compartido, que es la voz de Lucía. De esos:
 
 - **139** son textos de lectura fácil, **91** respuestas de actividades y **1** texto de página.
-- **150** tienen texto real; **81** son marcadores (true, false, none, item-1,item-2…).
-- Se generaron **95** en la voz de Mateo. Quedan **55** para mañana: el modelo gemini-3.8-flash-lite-tts tiene un límite de 100 pedidos por día.
-
-Mientras tanto, esos 55 siguen sonando con la grabación compartida de Lucía.
+- **150** tienen texto real y ya están todos en la voz de Mateo: 95 el 30/11 y 55 el 1/12.
+- **81** son marcadores (true, false, none, item-1,item-2…): no tienen texto hablado, así que siguen usando la grabación compartida.
 
 ## Candidatos para escuchar
 
