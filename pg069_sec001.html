@@ -103,6 +103,7 @@
 #content .adt-skin .wm-cover{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:12px;background:#f8f7ef;background-image:radial-gradient(circle at 50% 50%,#9be3c8 5px,transparent 6px);background-size:24px 24px;background-repeat:no-repeat}
 #content .adt-skin .wm-word{display:none;align-items:center;justify-content:center;text-align:center;font-size:1.2rem;font-weight:800;line-height:1.1;color:#1d1d1d;letter-spacing:.02em;word-break:break-word}
 #content .adt-skin .wm-card.is-open .wm-cover{display:none}
+#content .adt-skin .wm-grid.is-preview .wm-cover{display:none}
 #content .adt-skin .wm-card.is-open .wm-word{display:flex}
 #content .adt-skin .wm-card.is-open{border-color:#c4e8da;background:#fff}
 #content .adt-skin .wm-card.is-matched{border-color:#7fb294!important;background:#eef7f0!important;box-shadow:none!important;cursor:default}
@@ -275,7 +276,14 @@
       });
 
       shuffle();
-      setStatus('Ahora buscá las parejas. Tocá dos tarjetas por turno.', null);
+      locked = true;
+      if (grid) grid.classList.add('is-preview');
+      setStatus('Mirá las palabras. En unos segundos se darán vuelta.', null);
+      window.setTimeout(function () {
+        if (grid) grid.classList.remove('is-preview');
+        locked = false;
+        setStatus('Ahora buscá las parejas. Tocá dos tarjetas por turno.', null);
+      }, 3000);
 
       window.adtRegisterCustomActivity(section, {
         validate: function () {

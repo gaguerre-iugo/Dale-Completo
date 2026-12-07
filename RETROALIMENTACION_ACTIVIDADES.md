@@ -13,8 +13,8 @@ Cada actividad muestra un mensaje de estado al responder o al presionar **Enviar
 | Tipo | Mensajes únicos | Menciones |
 |---|---:|---:|
 | Actividades con retroalimentación propia | 66 | — |
-| Éxito | 50 | 101 |
-| Error | 60 | 110 |
+| Éxito | 51 | 98 |
+| Error | 60 | 112 |
 | Informativo | 14 | 20 |
 | Etiqueta accesible | 1 | 5 |
 
@@ -50,7 +50,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 | Primera | 6 | `pg011_sec002.html` | ARMAR PAREJAS |
 | Primera | 7 | `pg012_sec002.html` | ¿EN QUÉ FILA VAN? |
 | Primera | 8 | `pg013_sec004.html` | ¿QUÉ VOY A DECIR? |
-| Primera | 9 | `pg014_sec003.html` | ¿dónde va la imagen? |
+| Primera | 9 | `pg014_sec003.html` | ¿Dónde va la imagen? |
 | Primera | 10 | `pg016_sec002.html` | MEMORY |
 | Primera | 11 | `pg017_sec002.html` | ¿Qué voy a decir? |
 | Primera | 12 | `pg018_sec001.html` | AGRUPAR |
@@ -121,7 +121,6 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 **Error**
 
 - Seleccioná las imágenes de la vocal {letra actual} y probá otra vez.
-- Todavía no. Las opciones incorrectas se desmarcaron; las correctas quedan marcadas. Probá otra vez.
 - Todavía no. Seleccioná las que faltan y probá otra vez.
 
 **Informativo**
@@ -143,12 +142,12 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- Correcto. Todas las imágenes de E e I están en el grupo indicado.
+- Correcto. Todas las imágenes están en el grupo correcto.
 
 **Error**
 
-- Todavía faltan ubicar imágenes. Llevás {aciertos} correctas de {ubicadas} ubicadas.
-- No del todo. Tenés {aciertos} de {ubicadas} imágenes en el grupo correcto. Probá de nuevo.
+- Todavía falta ubicar algunas imágenes. Llevás {aciertos} de {ubicadas} correctamente ubicadas.
+- Todavía no. Lograste {aciertos} de {ubicadas} imágenes en el grupo correcto. Probá de nuevo.
 
 **Etiqueta accesible**
 
@@ -158,11 +157,11 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- [si {ganó}: ¡Correcto! Encontraste todas las parejas.] [si no: ✓ Muy bien. Las dos palabras empiezan con la misma letra.]
+- [si {ganó}: ¡Correcto! Encontraste todas las parejas.] [si no: Muy bien. Las dos palabras empiezan con el mismo sonido.]
 
 **Error**
 
-- ✗ No coinciden. Las tarjetas se darán vuelta otra vez.
+- No comienzan con el mismo sonido. Las tarjetas se darán vuelta otra vez.
 
 **Informativo**
 
@@ -172,7 +171,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- Correcto. Encontraste todas las palabras que empiezan con M.
+- Correcto. Encontraste todas las palabras que empiezan con el sonido /m/.
 
 **Error**
 
@@ -184,30 +183,30 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- ¡Muy bien! Encontraste las 3 parejas. Quedan 2 tarjetas trampa sin pareja.
+- ¡Muy bien! Encontraste las 3 parejas.
 - ✓ Encontraste una pareja que empieza con el mismo sonido.
 - Correcto. Encontraste las 3 parejas que empiezan con el mismo sonido.
 
 **Error**
 
-- ✗ Estas tarjetas no empiezan con el mismo sonido. Probá otra vez.
-- Todavía no están las 3 parejas completas. Seguí escuchando y probando.
+- ✗ Estas imágenes no empiezan con el mismo sonido. Probá otra vez.
+- Todavía no están las 3 parejas completas. Seguí escuchando y buscando.
 
 **Informativo**
 
-- Elegiste una tarjeta. Ahora buscá otra que empiece con el mismo sonido.
+- Elegiste una imagen. Ahora buscá otra que empiece con el mismo sonido.
 - Se desmarcó la tarjeta. Elegí una tarjeta para empezar.
 
 ### Primera parte — Actividad 7 — pg012_sec002.html — ¿EN QUÉ FILA VAN?
 
 **Éxito**
 
-- Correcto. Todas las imágenes están en la fila correcta indicada.
+- Correcto. Todas las imágenes están en la fila correcta.
 
 **Error**
 
 - Todavía faltan imágenes por ubicar. Llevás {aciertos} de {ubicadas} correctamente ubicadas.
-- No del todo. Revisá las imágenes marcadas con ✗ y probá otra vez.
+- Todavía no. Revisá las imágenes marcadas con ✗ y probá otra vez.
 
 **Etiqueta accesible**
 
@@ -229,16 +228,16 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 - Primero seleccioná la letra para comenzar.
 - Seleccioná una o más imágenes antes de enviar.
 
-### Primera parte — Actividad 9 — pg014_sec003.html — ¿dónde va la imagen?
+### Primera parte — Actividad 9 — pg014_sec003.html — ¿Dónde va la imagen?
 
 **Éxito**
 
-- Correcto. Clasificaste bien las imágenes de M y N.
+- Correcto. Clasificaste bien todas las imágenes.
 
 **Error**
 
 - Todavía faltan imágenes por clasificar. Recordá dejar afuera las que no empiezan con M ni con N.
-- No está del todo bien. Revisá las imágenes en M y N y volvé a intentar.
+- No está del todo bien. Revisá las imágenes clasificadas y volvé a intentar.
 
 **Etiqueta accesible**
 
@@ -248,17 +247,17 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- ¡Muy bien! Las dos imágenes empiezan con el mismo sonido. ✓
+- ¡Muy bien! Las dos imágenes empiezan con el mismo sonido.
 - ¡Juego completo! Encontraste todas las parejas que comienzan con el mismo sonido inicial.
 
 **Error**
 
-- No empiezan con el mismo sonido. ✗ Se vuelven a dar vuelta.
+- No empiezan con el mismo sonido.
 - Seguí jugando. Todavía faltan parejas por encontrar.
 
 **Informativo**
 
-- Elegiste una tarjeta. Buscá otra que empiece con el mismo sonido.
+- Elegiste una imagen. Buscá otra que empiece con el mismo sonido.
 
 ### Primera parte — Actividad 11 — pg017_sec002.html — ¿Qué voy a decir?
 
@@ -269,7 +268,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Seleccioná las imágenes de la letra {letra actual} y probá otra vez.
+- Seleccioná las imágenes que comienzan con el sonido {letra actual} y probá otra vez.
 - Todavía no. Seleccioná las que faltan y probá otra vez.
 
 **Informativo**
@@ -296,12 +295,12 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- Correcto. Descubriste los tres sonidos diferentes.
+- Correcto. Descubriste las tres imágenes diferentes.
 
 **Error**
 
 - Elegí una imagen en cada grupo y probá de nuevo.
-- No del todo. Revisá las imágenes marcadas con ✗ y volvé a intentar.
+- Revisá las imágenes marcadas con ✗ y volvé a intentarlo.
 
 ### Primera parte — Actividad 14 — pg020_sec001.html — ¿Cuál es el sonido inicial?
 
@@ -359,18 +358,18 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 19 — pg026_sec002.html — ¿QUÉ VOY A ESCRIBIR?
 
 **Éxito**
 
 - Correcto. Escribiste todos los nombres.
-- Tenés {aciertos} de {espacios} correctas.
 
 **Error**
 
 - Completá todos los espacios y volvé a intentar.
+- Todavía no. Tenés {aciertos} de {espacios} correctas.
 - [si {correcto}: ✓ Correcto] [si no: ✗ Revisá esta palabra]
 
 ### Primera parte — Actividad 20 — pg027_sec002.html — ¿CUÁNTAS RECORDÁS?
@@ -395,13 +394,13 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- ¡Bien! Ahora seleccioná la letra D.
-- ¡Listo! Encontraste las palabras de B y D.
+- ¡Bien! Ahora buscá las palabras que empiezan con el sonido /d/.
+- ¡Listo! Encontraste las palabras que empiezan con el sonido /b/ y el sonido /d/.
 
 **Error**
 
-- Revisá las palabras marcadas: no empiezan con {letra de la ronda}.
-- Todavía faltan palabras que empiezan con {letra de la ronda}.
+- Revisá las palabras marcadas.
+- Todavía faltan palabras que empiezan con el sonido /{round.toLowerCase()}/.
 
 **Informativo**
 
@@ -416,7 +415,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 **Error**
 
 - Completá todos los espacios y volvé a intentar.
-- No del todo. Tenés {aciertos} de {espacios} correctas.
+- Todavía no. Tenés {aciertos} de {espacios} correctas.
 - [si {correcto}: ✓ Correcto] [si no: ✗ Revisá esta palabra]
 
 ### Primera parte — Actividad 23 — pg030_sec001.html — ORDENAR LETRAS
@@ -427,18 +426,18 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 24 — pg031_sec001.html — ¿QUÉ VOY A ESCRIBIR?
 
 **Éxito**
 
-- Correcto. Escribiste todas las palabras.
+- Correcto. Escribiste todos los nombres.
 
 **Error**
 
 - Completá todos los espacios y volvé a intentar.
-- No del todo. Tenés {aciertos} de {espacios} correctas.
+- Todavía no. Tenés {aciertos} de {espacios} correctas.
 - [si {correcto}: ✓ Correcto] [si no: ✗ Revisá esta palabra]
 
 ### Primera parte — Actividad 25 — pg032_sec001.html — DEFINICIONES
@@ -446,7 +445,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 **Éxito**
 
 - ¡Listo! Uniste todas las definiciones con su imagen.
-- ¡Muy bien! Encontraste una pareja.
+- ¡Muy bien! Uniste una definición con su imagen. Encontraste una pareja.
 
 **Error**
 
@@ -456,12 +455,12 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- Correcto. Escribiste todas las palabras.
+- Correcto. Escribiste todos los nombres.
 
 **Error**
 
 - Completá todos los espacios y volvé a intentar.
-- No del todo. Tenés {aciertos} de {espacios} correctas.
+- Todavía no. Tenés {aciertos} de {espacios} correctas.
 - [si {correcto}: ✓ Correcto] [si no: [si {vacio}: ✗ Escribe esta palabra] [si no: ✗ Revisá esta palabra]]
 
 ### Primera parte — Actividad 27 — pg034_sec001.html — ORDENAR LETRAS
@@ -472,7 +471,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 28 — pg035_sec001.html — ORDENAR LETRAS
 
@@ -482,7 +481,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 29 — pg036_sec001.html — PALABRAS DICTADAS
 
@@ -492,7 +491,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 30 — pg037_sec001.html — PALABRAS DICTADAS
 
@@ -502,7 +501,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 31 — pg038_sec001.html — CAMBIAR PALABRAS
 
@@ -523,7 +522,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 33 — pg040_sec001.html — PALABRAS DICTADAS
 
@@ -533,7 +532,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 34 — pg041_sec001.html — CAMBIAR PALABRAS
 
@@ -554,7 +553,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 36 — pg043_sec001.html — PALABRAS DICTADAS
 
@@ -564,7 +563,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Primera parte — Actividad 37 — pg044_sec001.html — CAMBIAR PALABRAS
 
@@ -585,18 +584,18 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Segunda parte — Actividad 1 — pg050_sec001.html — ¿QUÉ VOY A ESCRIBIR?
 
 **Éxito**
 
-- Correcto. Escribiste todas las palabras.
-- Lograste {aciertos} de {espacios} correctas.
+- Correcto. Escribiste todos los nombres.
 
 **Error**
 
 - Completá todos los espacios y volvé a intentar.
+- Todavía no. Tenés {aciertos} de {espacios} correctas.
 - [si {correcto}: ✓ Correcto] [si no: [si {normalize(input.value) === ''}: ✗ Falta esta palabra] [si no: ✗ Revisá esta palabra]]
 
 ### Segunda parte — Actividad 2 — pg051_sec001.html — ¿QUÉ VOY A DECIR?
@@ -608,7 +607,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Vuelve a revisar.
+- Volvé a revisar.
 - Todavía no. Seleccioná las que faltan y probá otra vez.
 
 ### Segunda parte — Actividad 3 — pg053_sec001.html — ORDENAR LETRAS
@@ -619,18 +618,18 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Segunda parte — Actividad 4 — pg054_sec001.html — ¡ME EQUIVOQUÉ!
 
 **Éxito**
 
-- ¡Listo! Encontraste todas las diferencias.
-- ¡Muy bien! Encontraste la diferencia.
+- ¡Listo! Encontraste todos los sonidos diferentes.
+- ¡Muy bien! Encontraste el sonido diferente.
 
 **Error**
 
-- Esas letras no son las que cambian. Probá otra vez.
+- Ese no es el sonido que cambia. Probá otra vez.
 
 ### Segunda parte — Actividad 5 — pg055_sec001.html — DETECTIVE DE SONIDOS
 
@@ -666,34 +665,34 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- ¡Listo! Encontraste las palabras con /r/ suave.
+- ¡Listo! Encontraste las palabras con el sonido /r/ suave.
 
 **Error**
 
 - Revisá las palabras en rojo.
-- Todavía faltan palabras con /r/ suave. Seguí buscando.
+- Todavía faltan palabras con el sonido /r/ suave. Seguí buscando.
 
 ### Segunda parte — Actividad 8 — pg058_sec001.html — DEFINICIONES
 
 **Éxito**
 
 - ¡Listo! Uniste todas las definiciones con su imagen.
-- ¡Muy bien! Encontraste una pareja.
+- ¡Muy bien! Uniste una definición con su imagen.
 
 **Error**
 
-- Esa no es la imagen correcta. Volvé a intentarlo.
+- Esa no es la imagen. Volvé a intentarlo.
 
 ### Segunda parte — Actividad 9 — pg059_sec001.html — ¡ME EQUIVOQUÉ!
 
 **Éxito**
 
-- ¡Listo! Encontraste todas las diferencias.
-- ¡Muy bien! Encontraste la diferencia.
+- ¡Listo! Encontraste todos los sonidos diferentes.
+- ¡Muy bien! Encontraste el sonido diferente.
 
 **Error**
 
-- Esas letras no son las que cambian. Probá otra vez.
+- Ese no es el sonido que cambia. Probá otra vez.
 
 ### Segunda parte — Actividad 10 — pg060_sec001.html — ORDENAR LETRAS
 
@@ -703,25 +702,25 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Segunda parte — Actividad 11 — pg061_sec001.html — DETECTIVE DE SONIDOS
 
 **Éxito**
 
-- ¡Muy bien! Encontraste todas las palabras.
+- Correcto. Encontraste todas las imágenes.
 
 **Error**
 
-- Revisá las palabras en rojo.
-- Seguí buscando: todavía faltan palabras.
+- Todavía no. Revisá las imágenes en rojo y volvé a intentar.
+- Seguí buscando: todavía faltan imágenes.
 
 ### Segunda parte — Actividad 12 — pg062_sec001.html — ARMAR PAREJAS
 
 **Éxito**
 
 - ¡Listo! Formaste las tres parejas.
-- ¡Muy bien! Formaste una pareja.
+- ¡Muy bien! Formaste una pareja con el mismo sonido inicial.
 
 **Error**
 
@@ -735,7 +734,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Segunda parte — Actividad 14 — pg064_sec001.html — DETECTIVE DE SONIDOS
 
@@ -767,7 +766,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Segunda parte — Actividad 17 — pg066_sec001.html — Cambiar palabras
 
@@ -781,7 +780,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 **Éxito**
 
 - ¡Listo! Uniste todas las definiciones con su imagen.
-- ¡Muy bien! Encontraste una pareja.
+- ¡Muy bien! Uniste una definición con su imagen. Encontraste una pareja.
 
 **Error**
 
@@ -791,7 +790,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- Correcto. Escribiste todas las palabras.
+- Correcto. Escribiste todos los nombres.
 - Tenés {aciertos} de {espacios} correctas.
 
 **Error**
@@ -812,7 +811,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Informativo**
 
-- Tocá una tarjeta para dar vuelta y escuchar la palabra.
+- Ahora buscá las parejas. Tocá dos tarjetas por turno.
 
 ### Segunda parte — Actividad 21 — pg070_sec001.html — SOBRE CON LETRAS
 
@@ -822,18 +821,18 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Segunda parte — Actividad 22 — pg071_sec001.html — DETECTIVE DE SONIDOS
 
 **Éxito**
 
-- ¡Muy bien! Ahora buscá el sonido /{siguiente}/.
-- ¡Listo! Encontraste las palabras de los tres sonidos.
+- ¡Muy bien! Ahora buscá las palabras con el sonido /{siguiente}/.
+- ¡Listo! Encontraste todas las palabras.
 
 **Error**
 
-- Esas palabras no contienen el sonido /{sonido objetivo}/. Revisá las marcadas.
+- Esas palabras no contienen el sonido /{sonido objetivo}/. Revisá las marcadas en rojo.
 - Todavía faltan palabras con el sonido /{sonido objetivo}/.
 
 ### Segunda parte — Actividad 23 — pg072_sec001.html — ¿CUÁNTAS RECORDÁS?
@@ -841,13 +840,13 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 **Éxito**
 
 - ¡Correcto! Recordaste las seis palabras.
-- ✓ Correcto
+- Correcto
 
 **Error**
 
 - Revisá las marcadas con ✗ y probá otra vez.
 - Todavía faltan palabras.
-- ✗ Intentá otra vez
+- Intentá otra vez
 
 **Informativo**
 
@@ -880,7 +879,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 **Error**
 
 - Ese no es el último sonido. Probá otra vez.
-- Revisá las palabras marcadas: no tienen el sonido /c/.
+- Revisá las palabras marcadas en rojo: no tienen el sonido /c/.
 - Todavía faltan palabras con el sonido /c/.
 - Todavía faltan palabras por cambiar.
 
@@ -892,7 +891,7 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Error**
 
-- Todavía no. Fijate el orden de las letras y probá otra vez.
+- Todavía no. Fijate en el orden de las letras y probá otra vez.
 
 ### Segunda parte — Actividad 27 — pg075_sec001.html — ¡ME EQUIVOQUÉ!
 
@@ -909,11 +908,11 @@ Si una actividad no define un mensaje propio, el runtime muestra uno de estos me
 
 **Éxito**
 
-- Correcto. Escribiste todas las palabras.
-- Tenés {aciertos} de {espacios} correctas.
+- Correcto. Escribiste todos los nombres.
 
 **Error**
 
 - Completá todos los espacios y volvé a intentar.
+- Todavía no. Tenés {aciertos} de {espacios} correctas.
 - [si {correcto}: ✓ Correcto] [si no: [si {normalize(input.value) === ''}: ✗ Falta esta palabra] [si no: ✗ Revisá esta palabra]]
 

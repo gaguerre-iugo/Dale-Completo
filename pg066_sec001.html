@@ -128,8 +128,7 @@
       </div>
     </div>
     <div class="grid grid-cols-1 gap-3">
-      <p class="text-lg leading-relaxed text-gray-800" data-id="pg066_n0010">Seleccion&#xe1; cada una de las palabras y escuchalas, prestando mucha atenci&#xf3;n a su sonido final.</p>
-      <p class="text-lg leading-relaxed text-gray-800" data-id="pg066_n0012">Escrib&#xed; en los espacios c&#xf3;mo quedar&#xed;a cada una de las palabras si se le saca su sonido final.</p>
+      <p class="text-lg leading-relaxed text-gray-800" data-id="pg066_n0010">Seleccioná cada una de las palabras y escuchalas, prestando mucha atención a su sonido final.<br>Escribí en los espacios cómo quedaría cada una de las palabras si se le sacara su sonido final.</p>
     </div>
     <div class="sr-only">
       <p>Se repite el procedimiento con los dem&#xe1;s pares y luego se escriben ambas formas en el cuadernillo.</p>
@@ -260,7 +259,7 @@
             playAnswer(card);
             const hechas = solvedCount();
             if (hechas === cards.length) setStatus('¡Listo! Formaste todas las palabras nuevas.', true);
-            else setStatus('¡Muy bien! Quedó ' + card.dataset.answer + '.', true);
+            else setStatus('Correcto.', true);
           }
           return true;
         }
