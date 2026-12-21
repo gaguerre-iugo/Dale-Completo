@@ -1242,6 +1242,12 @@
   }
 
   function play(card) {
+    var slow = card.getAttribute("data-audio-slow");
+    if (slow && window.__adtKit && typeof window.__adtKit.playText === "function") {
+      try {
+        if (window.__adtKit.playText(slow)) return;
+      } catch (e) {}
+    }
     var id = card.getAttribute("data-audio-id") || card.getAttribute("data-audio-word");
     if (id && window.__adtKit && typeof window.__adtKit.playText === "function") {
       try {

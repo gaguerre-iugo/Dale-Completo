@@ -20,7 +20,7 @@
     <link href="./assets/libs/fontawesome/css/all.min.css" rel="stylesheet">
     <link href="./assets/fonts.css?v=2" rel="stylesheet">
     <link href="./assets/eva.css?v=51" rel="stylesheet">
-    <script src="./assets/eva-ui.js?v=60" defer></script>
+    <script src="./assets/eva-ui.js?v=61" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet">
@@ -321,10 +321,12 @@
 
       /* Suena el fono de la letra, no su nombre: "fff" y no "efe". */
       const FONO_AUDIO = {
-        A: 'fono_a', B: 'fono_b', C: 'fono_c', D: 'fono_d', E: 'fono_e', F: 'fono_f',
-        I: 'fono_i', J: 'fono_j', L: 'fono_l', M: 'fono_m', N: 'fono_n', O: 'fono_o',
-        P: 'fono_p', R: 'fono_r', S: 'fono_z', T: 'fono_t', U: 'text-pg006-49', V: 'fono_v',
-        Z: 'fono_z', 'LL': 'fono_ll',
+        A: 'fono_a', B: 'fono_b', C: 'fono_c', 'CH': 'fono_ch', D: 'fono_d', E: 'fono_e',
+        F: 'fono_f', G: 'fono_g', I: 'fono_i', J: 'fono_j', L: 'fono_l', 'LL': 'fono_ll',
+        M: 'fono_m', N: 'fono_n', 'Ñ': 'fono_enie', O: 'fono_o', P: 'fono_p', R: 'fono_r',
+        'RR': 'fono_rr', S: 'fono_s', T: 'fono_t', U: 'text-pg006-49', V: 'fono_v',
+        Z: 'fono_z',
+       Q: 'fono_c',
       };
       /* Si todavia no hay fono grabado para una letra, se usa su nombre. */
       const NOMBRE_AUDIO = {
@@ -347,7 +349,7 @@
       };
 
       const playLetter = function (letter) {
-        const key = (letter || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
+        const key = (letter || '').toUpperCase() === 'Ñ' ? 'Ñ' : (letter || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
         if (playAudio(FONO_AUDIO[key])) return;
         if (playAudio(NOMBRE_AUDIO[key])) return;
         speakFallback(letter);
@@ -365,6 +367,7 @@
       const WORD_AUDIO = { 'BALDE': 'gl005', 'BOLSA': 'gl022', 'CASTILLO': 'gl050', 'DIENTE': 'gl085', 'DUENDE': 'gl089' };
 
       const playRoundWord = function (round) {
+        if (playAudio('slow_' + WORD_AUDIO[round.dataset.word])) return;
         if (playAudio(WORD_AUDIO[round.dataset.word])) return;
         speakFallback((round.dataset.word || '').toLowerCase());
       };
@@ -494,7 +497,7 @@
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>
-    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=123"><\/script>');</script>
+    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=134"><\/script>');</script>
     <script src="./assets/scorm.js"></script>
     <script src="./assets/base.bundle.local.js?v=32"></script>
         <script>
