@@ -348,6 +348,15 @@
         note.textContent = '✗ Intentá otra vez';
       };
 
+      const markMissing = function (input) {
+        if (input.dataset.matched === 'true') return;
+        input.classList.remove('is-correct');
+        input.classList.add('is-wrong');
+        const note = feedbackFor(input);
+        note.className = 'input-feedback is-bad';
+        note.textContent = '✗ Falta esta palabra';
+      };
+
       inputs.forEach(function (input) {
         input.addEventListener('input', function () {
           evaluateInput(input);
@@ -372,7 +381,9 @@
       window.adtRegisterCustomActivity(section, {
         validate: function () {
           inputs.forEach(function (input) {
-            if (input.dataset.matched !== 'true') markWrong(input);
+            if (input.dataset.matched === 'true') return;
+            if (!normalize(input.value)) markMissing(input);
+            else markWrong(input);
           });
           if (allMatched()) {
             setStatus('¡Correcto! Recordaste las cinco palabras.', true);
@@ -417,7 +428,7 @@
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>
-    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=135"><\/script>');</script>
+    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=149"><\/script>');</script>
     <script src="./assets/scorm.js"></script>
     <script src="./assets/base.bundle.local.js?v=32"></script>
         <script>

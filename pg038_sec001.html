@@ -210,10 +210,10 @@
       let solved = 0;
 
       const LETTER_AUDIO = {
-        A: 'fono_a', B: 'fono_b', C: 'fono_c', 'CH': 'fono_ch', D: 'fono_d', E: 'fono_e',
-        F: 'fono_f', G: 'fono_g', H: 'letter_h', I: 'fono_i', J: 'fono_j', K: 'letter_k',
-        L: 'fono_l', 'LL': 'fono_ll', M: 'fono_m', N: 'fono_n', 'Ñ': 'fono_enie', O: 'fono_o',
-        P: 'fono_p', Q: 'fono_c', R: 'fono_r', 'RR': 'fono_rr', S: 'fono_s', T: 'fono_t',
+        A: 'pg025_vocal_a_larga', B: 'fono_b', C: 'fono_c', 'CH': 'fono_ch', D: 'fono_d', E: 'fono_e',
+        F: 'pg038_fono_f_larga', G: 'fono_g', H: 'letter_h', I: 'fono_i', J: 'fono_j', K: 'letter_k',
+        L: 'fono_l', 'LL': 'fono_ll', M: 'fono_m', N: 'fono_n', 'Ñ': 'fono_enie', O: 'pg025_vocal_o_larga',
+        P: 'fono_p', Q: 'fono_c', R: 'fono_r', 'RR': 'fono_rr', S: 'pg038_fono_s_larga', T: 'fono_t',
         U: 'text-pg006-49', V: 'fono_v', W: 'letter_w', X: 'letter_x', Y: 'letter_y',
         Z: 'fono_z',
       };
@@ -232,9 +232,15 @@
         } catch (e) {}
       };
 
-      const playLetter = function (letter) {
-        const key = (letter || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
-        if (playAudio(LETTER_AUDIO[key])) return;
+      const playLetter = function (letter, sourceEl) {
+        const key = (letter || '').toUpperCase() === 'Ñ' ? 'Ñ' : (letter || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
+        let audioId = LETTER_AUDIO[key];
+        const card = sourceEl && sourceEl.closest ? sourceEl.closest('[data-change]') : null;
+        if (key === 'R' && card) {
+          const target = (card.dataset.target || '').toUpperCase();
+          if (target === 'DARDO' || target === 'ORCA') audioId = 'fono_rr';
+        }
+        if (playAudio(audioId)) return;
         speakFallback(letter);
       };
 
@@ -243,7 +249,7 @@
         el.dataset.letterBound = 'true';
         el.setAttribute('role', 'button');
         el.setAttribute('tabindex', '0');
-        const play = function () { playLetter(el.textContent.trim()); };
+        const play = function () { playLetter(el.textContent.trim(), el); };
         el.addEventListener('click', play);
         el.addEventListener('keydown', function (e) {
           if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); }
@@ -348,7 +354,7 @@
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>
-    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=135"><\/script>');</script>
+    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=149"><\/script>');</script>
     <script src="./assets/scorm.js"></script>
     <script src="./assets/base.bundle.local.js?v=32"></script>
         <script>

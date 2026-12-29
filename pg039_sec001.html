@@ -260,9 +260,9 @@
       const status = section.querySelector('[data-activity-status]');
 
       const LETTER_AUDIO = {
-        A: 'fono_a', B: 'fono_b', C: 'fono_c', 'CH': 'fono_ch', D: 'fono_d', E: 'fono_e',
-        F: 'fono_f', G: 'fono_g', H: 'letter_h', I: 'fono_i', J: 'fono_j', K: 'letter_k',
-        L: 'fono_l', 'LL': 'fono_ll', M: 'fono_m', N: 'fono_n', 'Ñ': 'fono_enie', O: 'fono_o',
+        A: 'pg025_vocal_a_larga', B: 'fono_b', C: 'fono_c', 'CH': 'fono_ch', D: 'fono_d', E: 'pg025_vocal_e_larga',
+        F: 'fono_f', G: 'pg037_fono_g_larga', H: 'letter_h', I: 'fono_i', J: 'pg039_fono_j_larga', K: 'letter_k',
+        L: 'fono_l', 'LL': 'fono_ll', M: 'fono_m', N: 'fono_n', 'Ñ': 'fono_enie', O: 'pg025_vocal_o_larga',
         P: 'fono_p', Q: 'fono_c', R: 'fono_r', 'RR': 'fono_rr', S: 'fono_s', T: 'fono_t',
         U: 'text-pg006-49', V: 'fono_v', W: 'letter_w', X: 'letter_x', Y: 'letter_y',
         Z: 'fono_z',
@@ -283,7 +283,7 @@
       };
 
       const playLetter = function (letter) {
-        const key = (letter || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
+        const key = (letter || '').toUpperCase() === 'Ñ' ? 'Ñ' : (letter || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
         if (playAudio(LETTER_AUDIO[key])) return;
         speakFallback(letter);
       };
@@ -412,7 +412,7 @@
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>
-    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=135"><\/script>');</script>
+    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=149"><\/script>');</script>
     <script src="./assets/scorm.js"></script>
     <script src="./assets/base.bundle.local.js?v=32"></script>
         <script>

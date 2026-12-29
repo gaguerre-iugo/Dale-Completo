@@ -193,10 +193,10 @@
 
       /* Suena el fono de la letra, no su nombre: "fff" y no "efe". */
       const FONO_AUDIO = {
-        A: 'fono_a', B: 'fono_b', C: 'fono_c', 'CH': 'fono_ch', D: 'fono_d', E: 'fono_e',
-        F: 'fono_f', G: 'fono_g', I: 'fono_i', J: 'fono_j', L: 'fono_l', 'LL': 'fono_ll',
-        M: 'fono_m', N: 'fono_n', 'Ñ': 'fono_enie', O: 'fono_o', P: 'fono_p', R: 'fono_r',
-        'RR': 'fono_rr', S: 'fono_s', T: 'fono_t', U: 'text-pg006-49', V: 'fono_v',
+        A: 'pg025_vocal_a_larga', B: 'fono_b', C: 'fono_c', 'CH': 'fono_ch', D: 'fono_d', E: 'fono_e',
+        F: 'fono_f', G: 'pg037_fono_g_larga', I: 'fono_i', J: 'fono_j', L: 'fono_l', 'LL': 'fono_ll_larga',
+        M: 'fono_m_larga', N: 'fono_n_larga', 'Ñ': 'fono_enie', O: 'pg025_vocal_o_larga', P: 'fono_p', R: 'fono_r',
+        'RR': 'fono_rr', S: 'pg038_fono_s_larga', T: 'fono_t', U: 'text-pg006-49', V: 'fono_v',
         Z: 'fono_z',
        Q: 'fono_c',
       };
@@ -220,9 +220,20 @@
         } catch (e) {}
       };
 
-      const playLetter = function (letter) {
+      const playLetter = function (letter, sourceEl) {
         const key = (letter || '').toUpperCase() === 'Ñ' ? 'Ñ' : (letter || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
-        if (playAudio(FONO_AUDIO[key])) return;
+        let audioId = FONO_AUDIO[key];
+        if (key === 'R' && sourceEl) {
+          const card = sourceEl.closest ? sourceEl.closest('.me-card') : null;
+          if (card) {
+            const pair = card.querySelector('.me-pair');
+            const raw = pair ? (pair.textContent || '') : '';
+            const words = raw.split(/[–-]/).map(function (w) { return w.trim().toUpperCase(); });
+            const w = words[sourceEl.dataset.row === 'mistaken' ? 1 : 0] || '';
+            if (w.indexOf('R') === 0) audioId = 'fono_rr';
+          }
+        }
+        if (playAudio(audioId)) return;
         if (playAudio(NOMBRE_AUDIO[key])) return;
         speakFallback(letter);
       };
@@ -232,7 +243,7 @@
         const picked = {};
         card.querySelectorAll('.me-tile').forEach(function (tile) {
           tile.addEventListener('click', function () {
-            playLetter(tile.textContent.trim());
+            playLetter(tile.textContent.trim(), tile);
             if (card.classList.contains('is-correct') || card.dataset.locked === 'true') return;
             const row = tile.dataset.row;
             card.querySelectorAll('.me-tile.is-wrong').forEach(function (t) { t.classList.remove('is-wrong'); });
@@ -323,7 +334,7 @@
     </script>
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>
-    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=135"><\/script>');</script>
+    <script>if(location.protocol==="file:")document.write('<script src="./assets/offline-preloader.js?v=149"><\/script>');</script>
     <script src="./assets/scorm.js"></script>
     <script src="./assets/base.bundle.local.js?v=32"></script>
         <script>
